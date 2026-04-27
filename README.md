@@ -1,18 +1,46 @@
-# Harshika Aqua Laboratories Portal
+# 🌊 Harshika Aqua Laboratories Portal
+> **Advanced Marine Biology • Precision Pharma Solutions • Industrial Aquaculture**
 
-This is the production-ready distribution folder for the Harshika Aqua Lab Portal and Billing System.
+A premium, high-fidelity web portal and PWA-enabled billing system designed for the next generation of aquaculture management.
 
-## 🚀 How to Host on GitHub Pages
-1. Create a new repository on your GitHub account (e.g., `harshika-aqua`).
-2. Upload the **contents** of this `Harshika_Distribution` folder to the repository.
-3. Go to **Settings** > **Pages**.
-4. Under **Build and deployment**, set the Branch to `main` (or `master`) and folder to `/(root)`.
-5. Click **Save**.
+---
 
-Your site will be live at `https://your-username.github.io/harshika-aqua/`
+## 🚀 Key Features
 
-## 🛠️ Features Included:
-- **Interactive Aquarium Engine**: Background canvas with reactive marine life.
-- **PWA Ready**: Installable on Android/iOS via the included manifest and service worker.
-- **Smart Billing**: Full invoice generation with WhatsApp PDF sharing.
-- **Infinite Carousel**: App-like product dossier browsing.
+| Feature | Description |
+| :--- | :--- |
+| **Interactive Aquarium Engine** | A high-performance 2D canvas background with reactive marine life (Fish, Shrimp, Prawns) that respond to user interaction. |
+| **Scientific Dossiers** | An app-like, infinite horizontal carousel for exploring laboratory product dossiers with 3D depth effects. |
+| **Precision Billing** | A professional tax-compliant billing system with automatic GST calculations and "Words" conversion. |
+| **WhatsApp PDF Sharing** | Direct PDF sharing to WhatsApp via the Web Share API (mobile) and automated chat fallbacks (desktop). |
+| **PWA Ready** | Fully installable on iOS and Android with offline support for field-use billing. |
+
+---
+
+## 🛠️ Technical Stack
+
+- **Animations**: [GSAP](https://greensock.com/gsap/) (ScrollTrigger & Physics)
+- **Carousel Engine**: [Swiper.js](https://swiperjs.com/) (Coverflow Effect)
+- **PDF Logic**: [jsPDF](https://github.com/parallax/jsPDF) & [AutoTable](https://github.com/simonbengtsson/jsPDF-AutoTable)
+- **Icons**: [Lucide Icons](https://lucide.dev/)
+- **PWA**: Custom Service Worker & Web App Manifest
+
+---
+
+## 📦 Deployment Instructions
+
+1. **Create Repo**: Create a new repository on your account named `harshika-aqua-portal`.
+2. **Push Code**:
+   ```bash
+   git remote add origin https://github.com/r2dapps/harshika-aqua-portal.git
+   git push -u origin main
+   ```
+3. **Enable Pages**: Go to Repository **Settings > Pages** and select the `main` branch to host the site.
+
+---
+
+## 🧬 Laboratory Bio
+**Harshika Aqua Laboratories** bridges the gap between complex marine biology and practical pond management, providing pure science and premium results for aquaculture health.
+
+---
+*Created with Precision by r2dapps*
